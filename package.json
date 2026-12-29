@@ -1,0 +1,17 @@
+{
+  "name": "@ares/datasource-cli",
+  "version": "1.0.0",
+  "description": "CLI tools for generating aReS DataSource and DataSourceQuery settings",
+  "main": "src/index.js",
+  "bin": {
+    "ares-datasource": "./bin/aresDatasource.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node ./bin/aresDatasource.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  }
+}
