@@ -71,6 +71,7 @@ async function generateDatasource(options, question) {
   
   let driver = options.driver;
   if (!driver) {
+    // eslint-disable-next-line no-useless-assignment
     driver = await question("Driver (e.g. mysql, postgres, file): ");
   }
   
